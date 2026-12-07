@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-07-ai-digest]] — Claude Code v2.1.337 · Anthropic 격자암호 연구 · Gemini 4 Live 안경 · ChatGPT 음성 전환 · AgeMem
 - [[2026-12-06-ai-digest]] — AWS 온프렘 Claude · Claude Code v2.1.335 · Gemini 4 Live · GPT-6.1 Sol · OpenClaw 12.2
 - [[2026-12-05-ai-digest]] — Claude Code v2.1.333 · Fable 5.2 · Hermes v0.23 Hearth · Gemini 3.8 Flash 가격 · 메모리 정리 논문
 - [[2026-11-15-ai-digest]] — Claude Code v2.1.319 · Sonnet 4.5 퇴역 · OpenClaw 11.1 · Hermes Pantheon · Gemini 4 Carbon
