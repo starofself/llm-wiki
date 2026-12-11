@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-11-ai-digest]] — Claude Duet 정식 공개 · Gemini minis AI 동료 · ChatGPT Dots 전화 대행 · DEC-MEM · OpenClaw 12.5
 - [[2026-12-10-ai-digest]] — Claude Code 2.1.341 mv 확인 변경 · Gemini 스마트 안경 출시 · ChatGPT 위험 대화 개입 · LongMemOS
 - [[2026-12-09-ai-digest]] — Hermes Agent 1.0 Olympus · Claude 암호 해독 금지 정책 · Codex CLI 0.175 클라우드 실행 · OpenClaw 12.4
 - [[2026-12-08-ai-digest]] — 2612 메모리 논문(DC-Bench·E2Mem) · Gemini 4 Neon 급증 · GPT-6.2 Sol · OpenClaw 12.3 플러그인 안전
