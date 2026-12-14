@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-14-ai-digest]] — 비동기 도구 정식화 · Claude Code 샌드박스 변경 · 파인튜닝 API 12/15 종료 · 커스텀 GPT 종료 · 메모리 삭제 벤치마크
 - [[2026-12-13-ai-digest]] — Claude Duet 정식 출시 · GPT-6.3 Astra · gpt-5·o3 API 종료 · 기업용 Gemini 에이전트 · 메모리 논문 4편
 - [[2026-12-12-ai-digest]] — Anthropic 위험 평가 상향 · Gemini Transcribe 1 · ChatGPT Chat·Work 통합 테스트 · Hermes 1.0.2 · 장기 메모리 논문 3편
 - [[2026-12-11-ai-digest]] — Claude Duet 정식 공개 · Gemini minis AI 동료 · ChatGPT Dots 전화 대행 · DEC-MEM · OpenClaw 12.5
