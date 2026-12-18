@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-18-ai-digest]] — Claude 리셀러 한·일 출시 · 러시아 모집 사기 공동 차단 · Custom GPT 퇴역 · Antigravity 예약 자동화 · OpenClaw 2026.12.11
 - [[2026-12-17-ai-digest]] — GPT-6.3 Astra · OpenClaw 2026.12.x · Hermes v0.21 · Obsidian 로컬 LLM 플러그인 · 메모리 논문
 - [[2026-12-16-ai-digest]] — Gemini 앱 무료 에이전트(한국 포함) · Claude Code 음성 통화 베타 · Claude Explore · 메모리 벤치마크 DejaVuBench·DC-Bench · Hermes v0.21.2
 - [[2026-12-15-ai-digest]] — Claude Duet 전 세계 출시 · 암호 공격 금지 정책 · OpenAI 파인튜닝 종료 · Antigravity 대화 fork · E2Mem·LongMemOS
