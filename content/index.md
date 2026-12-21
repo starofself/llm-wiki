@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-21-ai-digest]] — Claude Code 12/19 편의성 · MCP 이미지 지원 · Gemini 에이전트 한국 무료 · 메모리 재공고화 · OpenClaw 이전버전 보존
 - [[2026-12-20-ai-digest]] — 다음 Opus 사전학습 지원 차단 · Gemini Helium 후속 · Antigravity 2.40.1 · Obsidian 1.16.1 · MemFactory
 - [[2026-12-19-ai-digest]] — Claude Conjectures · Quick Write 받아쓰기 · Gemini Helium · GPT-Live-1.2 영상 · Obsidian 공식 에이전트 CLI
 - [[2026-12-18-ai-digest]] — Claude 리셀러 한·일 출시 · 러시아 모집 사기 공동 차단 · Custom GPT 퇴역 · Antigravity 예약 자동화 · OpenClaw 2026.12.11
