@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-25-ai-digest]] — Hermes v1.1.0 · GPT-5.6 Sol 은퇴·OpenAI safety case · Opus 5.6 30일 보존 · 로컬 LLM Obsidian 플러그인
 - [[2026-12-24-ai-digest]] — Opus 5.6 후속·Claude Code 2.1.354 · GPT-6.2 Cyber·Voyager · Hermes v1.0.8 · OpenClaw 12.18 · Obsidian 모바일 1.16.2
 - [[2026-12-23-ai-digest]] — Claude Opus 5.6·Sonnet 5.6 · 연말 사용량 2배 · GPT-5.6 Sol 오늘 은퇴 · Gemini Helium Antigravity · Hermes v0.23
 - [[2026-12-22-ai-digest]] — GPT-5.6 Sol 12/23 은퇴 · Gemini Helium 12/18 · Claude Code 2.1.353 · 메모리 출처 추적 · OpenClaw 12.16
