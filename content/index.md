@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2026-12-28-ai-digest]] — GPT-6.3 Astra·GPT-5.6 Sol 퇴역 · OpenClaw 12.18 기본 모델 · Obsidian 1.16.2 · Hermes 버전 혼선
 - [[2026-12-27-ai-digest]] — 기억 열화 논문(NeurIPS) · AI 음성 경쟁 GPT-Live-1.2 · 보안 특화 모델 · Hermes machines · Obsidian 1.16.2
 - [[2026-12-26-ai-digest]] — OpenClaw 12.20 안전 점검·12.21 Codex 번들 · Hermes v1.1 권한·음성 · Claude 위젯 · Obsidian 모바일 1.16.2
 - [[2026-12-25-ai-digest]] — Hermes v1.1.0 · GPT-5.6 Sol 은퇴·OpenAI safety case · Opus 5.6 30일 보존 · 로컬 LLM Obsidian 플러그인
