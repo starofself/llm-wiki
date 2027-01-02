@@ -37,6 +37,7 @@ tags: ["22기", "vault"]
 
 > 매일 밤 10시 — AI·도구·논문·PKM 새 소식 + "Claude가 배울 것 / 내가 알 것"
 
+- [[2027-01-02-ai-digest]] — OpenAI API 구형 모델 1월 종료 · Claude 제목 전송 후속 · Hermes 1.1.3 · OpenClaw 12.27 · 소형 모델용 메모리 논문
 - [[2027-01-01-ai-digest]] — Codex 앱 코드 무단 전송 · Claude 대화 제목 외부 전송 · Gemini Flash API 2배 · OpenClaw 12.26 · Obsidian 1.16.3 얼리 액세스
 - [[2026-12-31-ai-digest]] — Gemini 4 코드 도난 · Anthropic 집단소송 · OpenClaw 12.24·12.25 · 메모리 보안 논문 · Antigravity CLI 1.6.7
 - [[2026-12-30-ai-digest]] — Claude 기기 점검 사과·데이터 삭제 · Codex 아이폰 미리보기 · BSD 증명 주장(미검증) · 메모리 논문 4편 · Gemini API 폐기 일정
